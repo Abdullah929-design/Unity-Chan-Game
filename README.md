@@ -2,28 +2,44 @@
 
 A 3D platformer game built in Unity featuring Unity-Chan as the main playable character.
 
+![Engine](https://img.shields.io/badge/engine-Unity%202022.3%20LTS-black?logo=unity)
+![Platform](https://img.shields.io/badge/platform-PC-blue)
+![License](https://img.shields.io/badge/license-Unspecified-lightgrey)
+
+## Table of Contents
+- [Demo](#demo)
+- [Project Details](#project-details)
+- [Controls](#controls)
+- [Technologies Used](#technologies-used)
+- [How to Run / Build](#how-to-run--build)
+- [How to Play](#how-to-play)
+- [Notes for Developers](#notes-for-developers)
+- [Credits](#credits)
+- [License](#license)
+
 ## Demo
 
-Embedded demo (click to play):
+[![Watch Demo](https://img.shields.io/badge/Watch%20Demo-Gameplay%20Video-blue?style=for-the-badge&logo=youtube&logoColor=white)](https://res.cloudinary.com/dv7fu8gwf/video/upload/v1786214870/UnityChanGame_-_StartMenu_-_Windows_Mac_Linux_-_Unity_2022.3.62f3__DX11__2026-08-08_23-45-29_gm6iir.mp4)
 
-<video controls width="720">
-  <source src="https://res.cloudinary.com/dv7fu8gwf/video/upload/v1786214870/UnityChanGame_-_StartMenu_-_Windows_Mac_Linux_-_Unity_2022.3.62f3__DX11__2026-08-08_23-45-29_gm6iir.mp4" type="video/mp4">
-  Your browser does not support the video tag. You can view the demo directly here: https://res.cloudinary.com/dv7fu8gwf/video/upload/v1786214870/UnityChanGame_-_StartMenu_-_Windows_Mac_Linux_-_Unity_2022.3.62f3__DX11__2026-08-08_23-45-29_gm6iir.mp4
-</video>
+*Click the button above to watch the full gameplay demo.*
 
-Direct link to the demo: https://res.cloudinary.com/dv7fu8gwf/video/upload/v1786214870/UnityChanGame_-_StartMenu_-_Windows_Mac_Linux_-_Unity_2022.3.62f3__DX11__2026-08-08_23-45-29_gm6iir.mp4
+> GitHub strips raw `<video>` tags from rendered READMEs, so a native inline player isn't possible on github.com. The badge above works with no extra files needed. For a richer preview:
+> - **Best result:** add a short looping GIF at `docs/demo.gif` and swap the badge line for `![Demo](docs/demo.gif)` — GIFs autoplay directly in the README with no click needed.
+> - **True inline playback:** drag-and-drop the mp4 into a GitHub issue/PR comment box on github.com — GitHub will host it and give you a `user-images.githubusercontent.com` URL that *does* play inline in rendered markdown. Swap that URL in here once you have it.
 
 ## Project Details
-- **Objective**: Collect 12 rotating diamonds to win the game before the 50-second timer runs out.
-- **Player Mechanics**: Control the character across platforms while avoiding falling off the map, which triggers a game over.
-- **AI Enemies**: Enemies utilize Unity's NavMesh navigation system to actively pursue the player.
-- **Level Obstacles**: Includes moving platforms and ledge mechanics to navigate.
-- **Game Flow**: Features a main menu start screen, in-game UI (score, timer, and game status), and auto-return functionality after win/loss conditions.
+- **Objective:** Collect 12 rotating diamonds to win the game before the 50-second timer runs out.
+- **Player Mechanics:** Control the character across platforms while avoiding falling off the map, which triggers a game over.
+- **AI Enemies:** Enemies utilize Unity's NavMesh navigation system to actively pursue the player.
+- **Level Obstacles:** Includes moving platforms and ledge mechanics to navigate.
+- **Game Flow:** Features a main menu start screen, in-game UI (score, timer, and game status), and auto-return functionality after win/loss conditions.
 
 ## Controls
-- Move: WASD or Arrow keys
-- Jump: Space
-- Camera: Mouse (click + drag) or Unity's default free camera when testing in editor
+| Action | Input |
+|---|---|
+| Move | WASD or Arrow keys |
+| Jump | Space |
+| Camera | Mouse (click + drag), or Unity's default free camera in editor |
 
 ## Technologies Used
 - Unity Engine (tested with Unity 2022.3 LTS)
@@ -56,6 +72,3 @@ Direct link to the demo: https://res.cloudinary.com/dv7fu8gwf/video/upload/v1786
 
 ## License
 Specify your license here (e.g., MIT) or remove this section if you prefer a different license.
-
-
-<!-- End of README -->
